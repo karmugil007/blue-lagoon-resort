@@ -25,6 +25,14 @@
   --body: #414848;
   --border: #c1c8c7;
 
+  /* Palette tints used for chips and placeholders (derived from the palette above) */
+  --chip-green-bg: var(--sand);
+  --chip-green-ink: var(--forest);
+  --chip-blue-bg: var(--ocean-teal);
+  --chip-blue-ink: var(--white);
+  --placeholder: var(--body);
+  --hover-light: var(--ivory);
+
   /* Legacy aliases so existing rules keep working */
   --navy: var(--deep-ocean);
   --teal: var(--ocean-teal);
@@ -43,7 +51,7 @@
   --radius-lg: 20px;
   --header-h: 80px;
 
-  --space-section: clamp(88px, 11vw, 150px);
+  --space-section: clamp(56px, 7vw, 96px);
   --lift-shadow: 0 22px 48px rgba(16, 45, 58, 0.12);
   --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -143,7 +151,7 @@ button { cursor: pointer; }
   flex-direction: column;
   gap: 12px;
   max-width: 680px;
-  margin-bottom: clamp(40px, 5vw, 72px);
+  margin-bottom: clamp(28px, 4vw, 48px);
 }
 .section-head-center { text-align: center; margin-left: auto; margin-right: auto; align-items: center; }
 
@@ -152,7 +160,7 @@ button { cursor: pointer; }
   align-items: flex-end;
   justify-content: space-between;
   gap: 24px;
-  margin-bottom: clamp(40px, 5vw, 72px);
+  margin-bottom: clamp(28px, 4vw, 48px);
   flex-wrap: wrap;
 }
 .section-head-row .section-head { margin-bottom: 0; }
@@ -170,10 +178,9 @@ button { cursor: pointer; }
 
 /* Grid children may shrink below their content, so nothing bleeds sideways */
 .grid-12 > *, .grid-2 > *, .grid-3 > *, .grid-4 > *, .band > *, .trio-grid > *,
-.facility-grid > *, .feature-grid > *, .venue-page-grid > *, .room-grid > *,
-.wedding-info > *, .gallery-strip > *, .gallery-strip-2 > *, .intro-grid > *,
-.food-grid > *, .contact-grid > *, .venue-grid > *, .card-row > *, .venue-list > *,
-.gallery-preview > *, .why-grid > *, .menu-grid > *, .form-grid > * { min-width: 0; }
+.facility-grid > *, .feature-grid > *, .room-grid > *,
+.contact-grid > *, .card-row > *,
+.gallery-preview > *, .form-grid > * { min-width: 0; }
 .image-frame, .card-media { max-width: 100%; }
 
 /* ---------- Typography (unchanged sizes and weights) ---------- */
@@ -254,11 +261,13 @@ button { cursor: pointer; }
   align-items: center;
   justify-content: center;
   gap: 8px;
+  min-height: 50px;
   padding: 14px 24px;
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
   font-weight: 600;
   font-size: 14px;
+  line-height: 20px;
   letter-spacing: 0.25px;
   line-height: 20px;
   transition: background-color 0.2s ease, color 0.2s ease, opacity 0.2s ease;
@@ -268,12 +277,13 @@ button { cursor: pointer; }
 .btn-navy { background: var(--navy); color: var(--white); }
 .btn-navy:hover { opacity: 0.9; }
 .btn-white { background: var(--white); color: var(--navy); }
-.btn-white:hover { background: #f2efe7; }
+.btn-white:hover { background: var(--hover-light); }
 .btn-outline-navy { background: transparent; color: var(--navy); border-color: var(--navy); }
 .btn-outline-navy:hover { background: var(--navy); color: var(--white); }
 .btn-outline-light { background: transparent; color: var(--white); border-color: rgba(255, 255, 255, 0.4); }
 .btn-outline-light:hover { background: rgba(255, 255, 255, 0.12); }
 .btn-block { width: 100%; }
+.btn .material-symbols-outlined { font-size: 20px; line-height: 1; flex-shrink: 0; }
 .btn-whatsapp { background: var(--green); color: var(--white); }
 
 .hero-actions {
@@ -309,8 +319,8 @@ button { cursor: pointer; }
   white-space: nowrap;
   align-self: flex-start;
 }
-.chip-green { background: #cffbdb; color: #0f3722; }
-.chip-blue { background: #e4f3ff; color: #083449; }
+.chip-green { background: var(--chip-green-bg); color: var(--chip-green-ink); }
+.chip-blue { background: var(--chip-blue-bg); color: var(--chip-blue-ink); }
 
 /* ---------- Header ---------- */
 .site-header {
@@ -370,25 +380,6 @@ button { cursor: pointer; }
 }
 .nav-link:hover { color: var(--teal); }
 .nav-link.is-active { color: var(--teal); border-bottom-color: var(--teal); }
-.nav-button .material-symbols-outlined { font-size: 16px; }
-.nav-dropdown { position: relative; }
-
-.dropdown-menu {
-  position: absolute;
-  top: calc(100% + 14px);
-  left: 0;
-  min-width: 260px;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  box-shadow: 0 12px 32px rgba(16, 45, 58, 0.14);
-  padding: 8px;
-  display: none;
-  flex-direction: column;
-}
-.dropdown-menu.is-open { display: flex; }
-.dropdown-menu a { padding: 10px 12px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 500; color: var(--ink); }
-.dropdown-menu a:hover { background: var(--cream); color: var(--teal); }
 
 .header-actions { display: flex; align-items: center; gap: 12px; }
 .menu-toggle {
@@ -412,8 +403,8 @@ button { cursor: pointer; }
   padding: 120px 0 112px;
 }
 .hero-sub {
-  min-height: 72vh;
-  min-height: 72svh;
+  min-height: 58vh;
+  min-height: 58svh;
   align-items: flex-end;
   padding: 140px 0 96px;
 }
@@ -478,31 +469,47 @@ button { cursor: pointer; }
 /* Full-bleed helper: stretches a block to the viewport edges */
 .bleed-x { margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw); }
 
-/* ---------- Home: intro (copy overlaps the image) ---------- */
-.intro-grid { align-items: center; }
-.intro-media {
-  grid-column: 5 / -1;
-  grid-row: 1;
-  height: clamp(380px, 50vw, 620px);
-  border-radius: var(--radius-lg) 0 0 var(--radius-lg);
-}
-.intro-copy {
-  grid-column: 1 / span 6;
-  grid-row: 1;
-  position: relative;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  align-items: flex-start;
-  background: var(--cream);
-  padding: 56px 64px 56px 0;
-  margin-right: -120px;
-  border-radius: var(--radius-lg);
-}
-
 /* ---------- Home: experiences (alternating full-width rows) ---------- */
 .card-row { display: flex; flex-direction: column; gap: clamp(72px, 9vw, 120px); }
+.experience-stack { display: block; gap: 0; }
+.experience-stack-stage {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(28px, 4vw, 44px);
+  perspective: 1500px;
+  perspective-origin: center center;
+}
+
+.experience-stack.is-stacked .experience-stack-stage {
+  position: sticky;
+  top: calc(var(--header-h) + 20px);
+  display: block;
+  overflow: hidden;
+  height: clamp(380px, calc(100vh - var(--header-h) - 48px), 720px);
+  height: clamp(380px, calc(100svh - var(--header-h) - 48px), 720px);
+}
+.experience-stack.is-stacked .experience-stack-card {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-lg);
+  transform-origin: center center;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  transition: none;
+  will-change: transform, opacity;
+}
+.experience-stack.is-stacked .experience-stack-card .card-media {
+  height: clamp(320px, 62vh, 540px);
+  box-shadow: 0 18px 42px rgba(16, 45, 58, 0.14);
+}
+.experience-stack.is-stacked .experience-stack-card .card-body {
+  align-self: center;
+  margin-bottom: 0;
+}
+.experience-stack.is-stacked .experience-stack-card .card-body > * {
+  transition: none;
+  will-change: transform, opacity;
+}
 
 .card-row .card {
   display: grid;
@@ -538,67 +545,20 @@ button { cursor: pointer; }
 .card-row .card:nth-child(2) .card-media { height: clamp(300px, 34vw, 460px); }
 .card-row .card:nth-child(4) .card-media { height: clamp(380px, 46vw, 620px); }
 .card-row .card-body .text-link { margin-top: 8px; }
+.experience-stack .experience-stack-card .card-media {
+  grid-column: 1 / span 8;
+  height: clamp(320px, 62vh, 540px);
+}
+.experience-stack .experience-stack-card .card-body { grid-column: 7 / span 5; }
+.experience-stack .experience-stack-card:nth-child(even) .card-media { grid-column: 1 / span 8; }
+.experience-stack .experience-stack-card:nth-child(even) .card-body { grid-column: 7 / span 5; }
+.experience-stack .experience-stack-card:nth-child(2) .card-media,
+.experience-stack .experience-stack-card:nth-child(4) .card-media { height: clamp(320px, 62vh, 540px); }
 
 .card-link:hover .card-media img { transform: scale(1.03); }
 .card-media { position: relative; overflow: hidden; background: var(--sand); }
 .card-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease-out); }
 
-/* ---------- Home: wedding venue highlight (cinematic + list) ---------- */
-.venue-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); row-gap: 56px; }
-
-.card-featured {
-  grid-column: 1 / -1;
-  position: relative;
-  background: none;
-  border: 0;
-  box-shadow: none;
-  overflow: visible;
-}
-.card-featured .card-media {
-  height: min(78vh, 720px);
-  min-height: 380px;
-  aspect-ratio: auto;
-  border-radius: 0;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-}
-.featured-foot {
-  position: absolute;
-  left: clamp(24px, 6vw, 96px);
-  bottom: 56px;
-  max-width: 440px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  padding: 32px;
-  background: var(--white);
-  border-radius: var(--radius-md);
-  box-shadow: var(--lift-shadow);
-}
-.featured-foot .body-sm { margin-top: 8px; }
-.featured-foot > div:first-child { display: flex; flex-direction: column; }
-
-.venue-list {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0 40px;
-  align-items: start;
-}
-border-top: 1px solid var(--gold);
-  border-radius: 0;
-  box-shadow: none;
-}
-.venue-item > div { display: flex; flex-direction: column; gap: 6px; }
-.venue-item:nth-child(2) { margin-top: 56px; }
-.venue-item:nth-child(3) { margin-top: 112px; }
-
-/* ---------- Home: why choose us (editorial list, no boxes) ---------- */
-.why-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 72px;
-  align-items: start;
-}
 .feature-card {
   display: flex;
   flex-direction: column;
@@ -610,8 +570,6 @@ border-top: 1px solid var(--gold);
   border-radius: 0;
   box-shadow: none;
 }
-.why-grid .feature-card:nth-child(even) { margin-top: 72px; }
-.why-grid .h4 { font-family: var(--font-display); font-weight: 500; font-size: 18px; line-height: 26px; color: var(--navy); }
 
 /* ---------- Home: facilities (asymmetric mosaic) ---------- */
 .facility-grid {
@@ -650,35 +608,6 @@ border-top: 1px solid var(--gold);
 .trio-grid > :nth-child(3) { grid-column: 10 / span 3; margin-top: 48px; }
 .trio-grid > :nth-child(3) .card-media { height: 340px; }
 
-/* ---------- Home: food (bleed to left edge, list not cards) ---------- */
-.food-grid { align-items: center; }
-.food-grid .food-media {
-  grid-column: 1 / span 6;
-  grid-row: 1;
-  height: clamp(420px, 52vw, 640px);
-  margin-left: calc(50% - 50vw);
-  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
-}
-.food-grid .food-copy {
-  grid-column: 8 / span 5;
-  grid-row: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-.mini-row { display: flex; flex-direction: column; gap: 0; padding-top: 8px; }
-.mini-card {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 16px 0;
-  background: none;
-  border: 0;
-  border-top: 1px solid var(--border);
-  border-radius: 0;
-}
-.mini-card .body-xs { font-size: 14px; line-height: 22px; letter-spacing: 0.1px; }
-
 /* ---------- Home: gallery preview (collage, no standalone page) ---------- */
 .gallery-preview {
   display: grid;
@@ -716,7 +645,7 @@ border-top: 1px solid var(--gold);
 .final-cta {
   position: relative;
   background: var(--navy);
-  padding: clamp(110px, 14vw, 180px) 0;
+  padding: clamp(72px, 9vw, 124px) 0;
   overflow: hidden;
 }
 .final-cta::after {
@@ -744,7 +673,7 @@ border-top: 1px solid var(--gold);
 /* ---------- Sub-page page header (no hero image) ---------- */
 .page-header {
   background: var(--cream);
-  padding: clamp(120px, 14vw, 170px) 0 clamp(64px, 8vw, 96px);
+  padding: clamp(80px, 9vw, 120px) 0 clamp(40px, 5vw, 64px);
 }
 .page-header .container { display: flex; flex-direction: column; gap: 16px; }
 .page-header .body-md { max-width: 620px; }
@@ -758,6 +687,284 @@ border-top: 1px solid var(--gold);
 .feature-grid > * { min-width: 0; }
 .feature-grid > :nth-child(odd) { grid-column: 1 / span 7; }
 .feature-grid > :nth-child(even) { grid-column: 8 / span 5; margin-top: 88px; }
+
+.garden-occasions { padding: 0 0 clamp(64px, 8vw, 112px); }
+.occasion-story-runway {
+  position: relative;
+  width: 100%;
+  background: var(--cream);
+}
+.occasion-story-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow: visible;
+  background: var(--cream);
+}
+.occasion-heading {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 36px;
+  padding: 32px 24px 0;
+}
+.occasion-heading > div:first-child { max-width: 680px; }
+.occasion-heading .eyebrow { color: var(--teal); }
+.occasion-heading .h2 { margin: 8px 0 14px; }
+.occasion-heading .body-md { max-width: 640px; }
+.occasion-story-aside {
+  display: grid;
+  justify-items: end;
+  gap: 14px;
+  min-width: 220px;
+}
+.occasion-story-count {
+  color: var(--navy);
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+}
+.occasion-story-progress {
+  width: 200px;
+  height: 2px;
+  overflow: hidden;
+  background: rgba(16, 45, 58, 0.18);
+}
+.occasion-story-progress span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--teal);
+  transform: scaleX(var(--occasion-progress, 0.2));
+  transform-origin: left center;
+}
+.occasion-story-runway.is-pinned .occasion-story-stage {
+  --occasion-thumb-width: min(17vw, 30svh);
+  position: sticky;
+  top: var(--header-h);
+  display: block;
+  height: calc(100vh - var(--header-h));
+  height: calc(100svh - var(--header-h));
+  min-height: min(480px, calc(100svh - var(--header-h)));
+  overflow: hidden;
+  background: var(--cream);
+  perspective: 1400px;
+}
+.occasion-story-runway.is-pinned .occasion-heading {
+  position: absolute;
+  z-index: 60;
+  inset: clamp(22px, 4.5svh, 48px) clamp(24px, 6vw, 92px) auto;
+  align-items: center;
+  max-width: 1704px;
+  margin: 0 auto;
+  padding: 0;
+  color: var(--navy);
+}
+.occasion-story-runway.is-pinned .occasion-heading { will-change: opacity, transform; }
+.occasion-story-runway.is-pinned .occasion-heading .eyebrow { color: var(--teal); }
+.occasion-story-runway.is-pinned .occasion-heading .body-md { color: var(--body); }
+.occasion-story-runway .occasion-heading .btn-outline-light {
+  border-color: var(--navy);
+  color: var(--navy);
+}
+.occasion-story-runway.is-pinned .occasion-heading .h2 {
+  color: var(--navy);
+  font-size: clamp(34px, 4.2vw, 60px);
+  line-height: 1.08;
+}
+.occasion-story-runway.is-pinned .occasion-heading > div:first-child { width: min(680px, 58%); }
+.occasion-story-runway.is-pinned .occasion-story-aside { grid-template-columns: auto auto; align-items: center; gap: 12px 18px; }
+.occasion-story-runway.is-pinned .occasion-story-aside .btn { grid-column: 1 / -1; }
+.occasion-story-runway.is-pinned .occasion-story-count { color: var(--navy); }
+.occasion-story-runway.is-pinned .occasion-story-progress { background: rgba(16, 45, 58, 0.18); }
+.occasion-story-runway.is-pinned .occasion-story-progress span { background: var(--teal); }
+.occasion-entry {
+  position: relative;
+  flex: 0 0 auto;
+  height: auto;
+  overflow: visible;
+  background: transparent;
+  transform-origin: center center;
+  backface-visibility: hidden;
+}
+.occasion-story-runway.is-pinned .occasion-entry {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  height: 100%;
+  overflow: hidden;
+  will-change: transform, opacity, clip-path;
+}
+.occasion-visual {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(180px, 320px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  width: 100%;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  background: transparent;
+}
+.occasion-outdoor .occasion-visual { grid-template-columns: minmax(0, 1fr); }
+.occasion-story-runway.is-pinned .occasion-visual {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+}
+.occasion-visual::after {
+  display: none;
+}
+.occasion-story-runway.is-pinned .occasion-visual img {
+  display: none;
+}
+.occasion-visual img {
+  position: relative;
+  inset: auto;
+  display: block;
+  width: min(100%, 320px);
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transform: none;
+}
+.occasion-caption {
+  position: relative;
+  width: min(560px, 100%);
+  margin: 0;
+  color: var(--navy);
+}
+.occasion-story-runway.is-pinned .occasion-caption {
+  position: absolute;
+  z-index: 2;
+  bottom: calc(var(--occasion-thumb-width, min(17vw, 30svh)) * 4 / 3 + clamp(28px, 4vh, 48px));
+  left: clamp(24px, 8vw, 128px);
+  width: min(560px, 46vw);
+  color: var(--navy);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.occasion-index {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+.occasion-caption .h3 {
+  margin-bottom: 8px;
+  color: var(--navy);
+  font-size: clamp(38px, 5vw, 68px);
+  line-height: 1.08;
+}
+.occasion-caption .body-sm {
+  max-width: 440px;
+  margin-bottom: 18px;
+  color: var(--body);
+  font-size: 16px;
+}
+.occasion-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--navy);
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.occasion-cta:hover .material-symbols-outlined { transform: translate(3px, -3px); }
+.occasion-cta .material-symbols-outlined { font-size: 19px; transition: transform 0.3s var(--ease-out); }
+.occasion-cta:focus-visible { outline-color: var(--navy); }
+.occasion-story-rail { display: none; }
+.occasion-story-runway.is-pinned .occasion-story-rail {
+  position: absolute;
+  z-index: 70;
+  bottom: clamp(18px, 3svh, 30px);
+  left: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(20px, 3vw, 44px);
+  width: max-content;
+  padding: 0 clamp(24px, 4vw, 64px) 0 calc(70vw - var(--occasion-thumb-width) / 2);
+  will-change: transform;
+}
+.occasion-thumb {
+  position: relative;
+  display: block;
+  flex: 0 0 var(--occasion-thumb-width);
+  width: var(--occasion-thumb-width);
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--white);
+  text-align: left;
+  transform-origin: 50% 100%;
+  will-change: transform, clip-path;
+}
+.occasion-thumb:focus-visible { outline: 2px solid var(--white); outline-offset: 4px; }
+.occasion-thumb img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.occasion-thumb::after {
+  position: absolute;
+  inset: 35% 0 0;
+  background: linear-gradient(transparent, rgba(16, 45, 58, 0.9));
+  content: "";
+  pointer-events: none;
+}
+.occasion-thumb-label {
+  position: absolute;
+  z-index: 1;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+.occasion-thumb-empty {
+  background: rgba(16, 45, 58, 0.08);
+}
+.occasion-thumb-empty::after { display: none; }
+.occasion-thumb-empty .occasion-thumb-label { color: var(--navy); }
+.occasion-thumb.is-current .occasion-thumb-label { opacity: 1; }
+.occasion-birthday .occasion-visual img,
+.occasion-thumb-birthday img { object-position: 50% 55%; }
+.occasion-anniversary .occasion-visual img,
+.occasion-thumb-anniversary img { object-position: 55% center; }
+.occasion-family .occasion-visual img,
+.occasion-thumb-family img { object-position: 48% center; }
+.occasion-private .occasion-visual img,
+.occasion-thumb-private img { object-position: 60% center; }
+.occasion-outdoor .occasion-visual img,
+.occasion-thumb-outdoor img { object-position: 52% center; }
+
+@media (min-width: 761px) and (max-width: 1024px) {
+  .occasion-story-runway.is-pinned .occasion-story-stage {
+    --occasion-thumb-width: min(33vw, 34svh);
+  }
+}
 
 .feature-grid.grid-4 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -773,19 +980,6 @@ border-top: 1px solid var(--gold);
   border-radius: 0;
   box-shadow: none;
 }
-
-.gallery-strip {
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 24px;
-  align-items: start;
-  margin-bottom: 56px;
-}
-.gallery-strip > :nth-child(1) { grid-column: 1 / span 7; }
-.gallery-strip > :nth-child(1) .image-frame { height: 560px; }
-.gallery-strip > :nth-child(2) { grid-column: 8 / span 5; margin-top: 160px; }
-.gallery-strip > :nth-child(2) .image-frame { height: 400px; }
-.gallery-strip > :nth-child(3) { grid-column: 3 / span 4; margin-top: 40px; }
-.gallery-strip > :nth-child(3) .image-frame { height: 320px; }
 
 .info-grid { margin-top: 32px; }
 .info-card {
@@ -823,31 +1017,138 @@ border-top: 1px solid var(--gold);
 .feature-grid > .package-card:nth-child(even) { margin-top: 56px; }
 
 /* ---------- Weddings ---------- */
-.venue-page-grid {
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 56px 24px;
-  align-items: start;
+.wedding-story {
+  padding-top: clamp(20px, 2.5vw, 36px);
+  padding-bottom: var(--space-section);
 }
-.venue-page-grid > * { min-width: 0; }
-.venue-page-grid .card { background: var(--white); border: 1px solid rgba(193, 200, 199, 0.4); box-shadow: var(--lift-shadow); }
-.venue-page-grid .card-media { aspect-ratio: auto; height: 380px; }
-.venue-page-grid > :nth-child(4) { order: -1; grid-column: 1 / -1; }
-.venue-page-grid > :nth-child(4) .card-media { height: min(60vw, 560px); }
-.venue-page-grid > :nth-child(1) { grid-column: 1 / span 5; }
-.venue-page-grid > :nth-child(2) { grid-column: 7 / span 6; margin-top: 120px; }
-.venue-page-grid > :nth-child(3) { grid-column: 2 / span 5; }
-.venue-page-grid .card-body { gap: 12px; }
-
-.wedding-info {
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 32px 24px;
-  align-items: start;
+.wedding-story-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 36px;
+  margin-bottom: clamp(24px, 3vw, 40px);
 }
-.wedding-info > :nth-child(1) { grid-column: 1 / span 4; }
-.wedding-info > :nth-child(2) { grid-column: 5 / span 4; margin-top: 96px; }
-.wedding-info > :nth-child(3) { grid-column: 9 / span 4; margin-top: 32px; }
-.wedding-info .info-card { gap: 16px; }
-
+.wedding-story-heading > div:first-child { max-width: 660px; }
+.wedding-story-heading .h2 { margin: 10px 0 14px; }
+.wedding-story-aside {
+  display: grid;
+  justify-items: end;
+  gap: 12px;
+  min-width: 220px;
+  padding-bottom: 4px;
+}
+.wedding-story-count {
+  color: var(--navy);
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+}
+.wedding-story-progress {
+  width: 200px;
+  height: 2px;
+  overflow: hidden;
+  background: rgba(16, 45, 58, 0.18);
+}
+.wedding-story-progress span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--teal);
+  transform: scaleX(var(--wedding-progress, 0.25));
+  transform-origin: left center;
+}
+.wedding-story-stage {
+  position: relative;
+  height: clamp(440px, 68vh, 680px);
+  height: clamp(440px, 68svh, 680px);
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--navy);
+  perspective: 1600px;
+  perspective-origin: 50% 48%;
+}
+.wedding-story-runway.is-pinned .wedding-story-stage {
+  position: sticky;
+  top: calc(var(--header-h) + 20px);
+  transform-style: preserve-3d;
+}
+.wedding-venue-slide {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--navy);
+  transform-origin: center center;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  will-change: transform, opacity, clip-path;
+}
+.wedding-story-runway.is-pinned .wedding-venue-slide {
+  position: absolute;
+  inset: 0;
+}
+.wedding-story-runway:not(.is-pinned) .wedding-story-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: auto;
+  overflow: visible;
+  border-radius: 0;
+  background: transparent;
+  perspective: none;
+}
+.wedding-story-runway:not(.is-pinned) .wedding-venue-slide {
+  position: relative;
+  flex: 0 0 auto;
+  height: auto;
+  min-height: clamp(440px, 68vh, 680px);
+  transform: none !important;
+  opacity: 1 !important;
+  clip-path: none !important;
+  will-change: auto;
+}
+.wedding-venue-image,
+.wedding-venue-overlay {
+  position: absolute;
+  inset: 0;
+}
+.wedding-venue-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.025);
+}
+.wedding-venue-image-raja img { object-position: 42% center; }
+.wedding-venue-image-prince img { object-position: 62% center; }
+.wedding-venue-overlay {
+  background:
+    linear-gradient(90deg, rgba(16, 45, 58, 0.76) 0%, rgba(16, 45, 58, 0.42) 52%, rgba(16, 45, 58, 0.06) 100%),
+    linear-gradient(0deg, rgba(16, 45, 58, 0.58) 0%, rgba(16, 45, 58, 0) 65%);
+}
+.wedding-venue-copy {
+  position: relative;
+  z-index: 1;
+  width: min(620px, 72%);
+  padding: clamp(28px, 5.5vw, 76px);
+}
+.wedding-venue-copy .hero-title {
+  margin: 8px 0 14px;
+  font-size: clamp(44px, 6.2vw, 82px);
+  line-height: 1.05;
+}
+.wedding-venue-copy .body-md { max-width: 440px; }
+.wedding-venue-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 24px;
+}
 /* Supporting facilities uses .feature-grid.grid-4 (see Garden section) */
 
 /* ---------- AC rooms ---------- */
@@ -857,11 +1158,6 @@ border-top: 1px solid var(--gold);
   align-items: start;
 }
 .room-grid > * { min-width: 0; }
-.room-grid > :nth-child(1) { grid-column: 1 / span 5; }
-.room-grid > :nth-child(2) { grid-column: 7 / span 6; margin-top: 120px; }
-.room-grid > :nth-child(3) { grid-column: 1 / span 4; }
-.room-grid > :nth-child(4) { grid-column: 6 / span 4; margin-top: 56px; }
-.room-grid > :nth-child(5) { grid-column: 10 / span 3; }
 .room-card {
   background: var(--white);
   border: 1px solid rgba(193, 200, 199, 0.4);
@@ -874,18 +1170,6 @@ border-top: 1px solid var(--gold);
 }
 .room-card .btn { margin-top: 10px; }
 .price-note { color: var(--teal); font-weight: 600; margin-top: 6px; }
-
-.gallery-strip-2 {
-  display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 24px;
-  margin-top: 56px;
-  align-items: start;
-}
-.gallery-strip-2 > :nth-child(1) { grid-column: 1 / span 7; }
-.gallery-strip-2 > :nth-child(1) .image-frame { height: 520px; }
-.gallery-strip-2 > :nth-child(2) { grid-column: 8 / span 5; margin-top: 180px; margin-left: -72px; position: relative; z-index: 1; }
-.gallery-strip-2 > :nth-child(2) .image-frame { height: 420px; box-shadow: var(--lift-shadow); }
 
 /* ---------- Facilities bands (alternating full-bleed / split) ---------- */
 .band {
@@ -922,36 +1206,6 @@ border-top: 1px solid var(--gold);
 }
 .sub-item { display: flex; flex-direction: column; gap: 6px; }
 
-/* ---------- Food page ---------- */
-.menu-docs {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  flex-wrap: wrap;
-  padding: 8px 0 48px;
-  border-bottom: 1px solid var(--gold);
-}
-.menu-docs .body-sm { margin-top: 6px; }
-
-.menu-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 48px 56px;
-  align-items: start;
-}
-.menu-block { display: flex; flex-direction: column; gap: 12px; }
-.menu-block:nth-child(2), .menu-block:nth-child(4) { margin-top: 96px; }
-.menu-block .eyebrow { margin-bottom: 4px; }
-.menu-item {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 16px 0;
-  border-top: 1px solid var(--gold);
-}
-.menu-item .body-xs { color: var(--teal); font-weight: 600; font-size: 13px; }
-
 /* ---------- Forms ---------- */
 .enquiry-form { display: flex; flex-direction: column; gap: 22px; margin-top: 28px; }
 .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 16px; }
@@ -969,7 +1223,7 @@ border-top: 1px solid var(--gold);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 .field textarea { resize: vertical; min-height: 100px; }
-.field input::placeholder, .field textarea::placeholder { color: #8a9292; }
+.field input::placeholder, .field textarea::placeholder { color: var(--placeholder); opacity: 1; }
 .field input:focus, .field select:focus, .field textarea:focus {
   outline: none;
   border-color: var(--teal);
@@ -1002,24 +1256,6 @@ border-top: 1px solid var(--gold);
   background: var(--cream);
 }
 .map-icon { font-size: 40px; color: var(--teal); }
-
-/* ---------- FAQ ---------- */
-.faq-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
-.faq-item {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 22px 0;
-border-top: 1px solid var(--gold);
-  font-weight: 600;
-  font-size: 15px;
-  color: var(--navy);
-  cursor: pointer;
-}
-.faq-item:last-child { border-bottom: 1px solid var(--gold); }
-.faq-item .material-symbols-outlined { color: var(--teal); transition: transform 0.3s var(--ease-out); }
-.faq-list-compact .faq-item { padding: 18px 0; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--navy); color: rgba(255, 255, 255, 0.85); padding: 64px 0 32px; }
@@ -1075,23 +1311,15 @@ border-top: 1px solid var(--gold);
 }
 .whatsapp-float .material-symbols-outlined { font-size: 20px; }
 
-/* ---------- Page transition ---------- */
-.page { animation: pageIn 0.5s var(--ease-out); }
-@keyframes pageIn { from { opacity: 0; } to { opacity: 1; } }
-
 /* ---------- Responsive ---------- */
 @media (max-width: 1180px) {
-  .main-nav { gap: 16px; }
-  .nav-link { font-size: 13px; }
+  .main-nav { gap: 10px; }
+  .nav-link { font-size: 12px; }
   .hero-title { font-size: 44px; line-height: 52px; }
   .hero-title-sub { font-size: 40px; line-height: 48px; }
   .gallery-preview { grid-auto-rows: 96px; }
-}
 
-@media (max-width: 1024px) {
-  :root { --gutter: 20px; }
   .menu-toggle { display: inline-flex; }
-
   .main-nav {
     position: absolute;
     top: var(--header-h);
@@ -1104,61 +1332,53 @@ border-top: 1px solid var(--gold);
     border-bottom: 1px solid var(--border);
     box-shadow: 0 14px 30px rgba(16, 45, 58, 0.12);
     padding: 8px var(--gutter) 16px;
+    max-height: calc(100vh - var(--header-h));
+    max-height: calc(100svh - var(--header-h));
+    overflow-y: auto;
     display: none;
   }
   .main-nav.is-open { display: flex; }
-  .main-nav > a, .nav-dropdown > .nav-button {
+  .main-nav > a {
     padding: 14px 0;
     border-bottom: 1px solid rgba(193, 200, 199, 0.5);
     width: 100%;
-    justify-content: space-between;
   }
-  .nav-dropdown { width: 100%; }
-  .dropdown-menu { position: static; box-shadow: none; border: 0; padding: 0 0 8px 12px; min-width: 0; }
   .header-actions .btn-sm { display: none; }
+}
 
-  .intro-media, .intro-copy, .food-grid .food-media, .food-grid .food-copy,
-  .card-featured, .venue-list, .contact-left, .contact-right { grid-column: 1 / -1; }
-  .intro-copy { margin-right: 0; padding: 40px 32px; margin-top: -60px; margin-left: 16px; margin-right: 16px; }
-  .intro-media { grid-row: 2; border-radius: var(--radius-lg); }
-  .intro-copy { grid-row: 1; }
-  .food-grid .food-media { margin-left: calc(50% - 50vw); }
-  .food-grid .food-copy { grid-row: 2; }
+@media (max-width: 1024px) {
+  :root { --gutter: 20px; }
 
+  .contact-left, .contact-right { grid-column: 1 / -1; }
   .contact-left { position: static; }
   .contact-right { margin-top: 0; }
 
-  .why-grid { grid-template-columns: 1fr; }
-  .why-grid .feature-card:nth-child(even) { margin-top: 0; }
-
-  .facility-grid > *, .trio-grid > *, .feature-grid > *, .venue-page-grid > *,
-  .room-grid > *, .wedding-info > *, .gallery-strip > *, .gallery-strip-2 > *,
+  .facility-grid > *, .trio-grid > *, .feature-grid > *, .room-grid > *,
   .card-row .card-media, .card-row .card-body { margin-top: 0; }
   .facility-grid > *, .trio-grid > * { grid-column: span 6; }
   .facility-grid > :nth-child(1), .trio-grid > :nth-child(1) { grid-column: 1 / -1; }
   .feature-grid > * { grid-column: 1 / -1; }
   .feature-grid.grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .venue-page-grid > * { grid-column: 1 / -1; }
   .room-grid > * { grid-column: 1 / -1; }
-  .wedding-info > * { grid-column: 1 / -1; }
-  .gallery-strip > *, .gallery-strip-2 > * { grid-column: 1 / -1; }
-  .gallery-strip > * .image-frame, .gallery-strip-2 > * .image-frame { height: 340px; }
-  .gallery-strip-2 > :nth-child(2) { margin-left: 0; }
-
-  .venue-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .venue-item:nth-child(2), .venue-item:nth-child(3) { margin-top: 0; }
-
-  .menu-grid { grid-template-columns: 1fr; }
-  .menu-block:nth-child(2), .menu-block:nth-child(4) { margin-top: 0; }
-
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .band-full > .band-copy { margin: -80px 16px 0; width: auto; }
 }
 
 @media (max-width: 760px) {
-  :root { --space-section: 72px; }
+  :root { --space-section: 44px; }
 
-  .hero, .hero-sub { min-height: 88vh; min-height: 88svh; padding: 104px 0 80px; }
+  .experience-stack.is-stacked { height: auto !important; }
+  .experience-stack.is-stacked .experience-stack-stage { position: relative; height: auto; }
+  .experience-stack.is-stacked .experience-stack-card {
+    position: relative;
+    inset: auto;
+    box-shadow: none;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .hero { min-height: 82vh; min-height: 82svh; padding: 104px 0 80px; }
+  .hero-sub { min-height: 64vh; min-height: 64svh; padding: 88px 0 64px; }
   .hero-title { font-size: 32px; line-height: 40px; }
   .hero-title-sub { font-size: 32px; line-height: 40px; }
   .hero-text { font-size: 16px; line-height: 24px; }
@@ -1168,24 +1388,23 @@ border-top: 1px solid var(--gold);
   .h2 { font-size: 28px; line-height: 36px; }
 
   .section-head-row { flex-direction: column; align-items: flex-start; }
+  .section-head, .section-head-row { margin-bottom: 28px; }
 
   .card-row .card { display: flex; flex-direction: column; }
   .card-row .card-media { height: 300px; }
   .card-row .card-body { margin: -48px 14px 0; padding: 28px; }
   .card-row .card:nth-child(even) .card-body { margin: -48px 14px 0; }
+  .experience-stack .experience-stack-card .card-media { height: 300px; grid-column: auto; }
+  .experience-stack .experience-stack-card:nth-child(2) .card-media,
+  .experience-stack .experience-stack-card:nth-child(4) .card-media { height: 300px; }
 
-  .featured-foot { position: static; margin: 16px var(--gutter) 0; max-width: none; box-shadow: var(--lift-shadow); }
-  .card-featured .card-media { height: 62vh; min-height: 300px; }
-
-  .venue-list { grid-template-columns: 1fr; }
-  .card-row .card > *, .intro-grid > *, .food-grid > *, .contact-grid > * { min-width: 0; }
+  .card-row .card > *, .contact-grid > * { min-width: 0; }
   .facility-grid > *, .trio-grid > * { grid-column: 1 / -1; }
   .facility-grid .card-media, .trio-grid .card-media { height: 280px; }
   .facility-grid > :nth-child(1) .card-media, .facility-grid > :nth-child(2) .card-media,
   .facility-grid > :nth-child(6) .card-media, .trio-grid > :nth-child(2) .card-media,
   .trio-grid > :nth-child(3) .card-media { height: 300px; }
 
-  .why-grid { gap: 0; }
   .form-grid { grid-template-columns: 1fr; }
   .feature-grid.grid-4 { grid-template-columns: 1fr; }
 
@@ -1194,7 +1413,6 @@ border-top: 1px solid var(--gold);
   .gp-tall-1, .gp-wide-5, .gp-wide-7 { grid-column: span 2 !important; }
 
   .info-card-wide { flex-direction: column; align-items: flex-start; padding: 28px; }
-  .menu-docs { flex-direction: column; align-items: flex-start; }
   .band, .band-full { grid-template-columns: minmax(0, 1fr); }
   .band > *, .band-reverse > * { min-width: 0; width: 100%; grid-column: 1 / -1; grid-row: auto; }
   .text-link { white-space: normal; }
@@ -1204,16 +1422,14 @@ border-top: 1px solid var(--gold);
 
   .footer-grid { grid-template-columns: 1fr; }
   .whatsapp-float span:last-child { display: none; }
-  .room-grid .room-card, .wedding-info .info-card { padding: 26px; }
+  .room-grid .room-card { padding: 26px; }
 }
 
 /* ---------- Responsive overrides (win over the nth-child placements) ---------- */
 @media (max-width: 1024px) {
   .facility-grid > *, .trio-grid > * { grid-column: span 6 !important; margin-top: 0 !important; }
   .facility-grid > :nth-child(1), .trio-grid > :nth-child(1) { grid-column: 1 / -1 !important; }
-  .feature-grid > *, .venue-page-grid > *, .room-grid > *, .wedding-info > *,
-  .gallery-strip > *, .gallery-strip-2 > * { grid-column: 1 / -1 !important; margin-top: 0 !important; }
-  .gallery-strip-2 > :nth-child(2) { margin-left: 0 !important; }
+  .feature-grid > *, .room-grid > * { grid-column: 1 / -1 !important; margin-top: 0 !important; }
   .band > .band-copy, .band-reverse > .band-copy,
   .band > .image-frame, .band-reverse > .image-frame { grid-column: 1 / -1 !important; grid-row: auto !important; }
 }
@@ -1225,9 +1441,169 @@ border-top: 1px solid var(--gold);
 
 /* Twelve-column grids need small column gaps on phones (11 gaps must fit the width) */
 @media (max-width: 760px) {
-  .grid-12, .intro-grid, .food-grid, .contact-grid, .venue-grid, .facility-grid, .trio-grid,
-  .feature-grid, .venue-page-grid, .room-grid, .wedding-info, .gallery-strip, .gallery-strip-2,
+  .grid-12, .contact-grid, .facility-grid, .trio-grid,
+  .feature-grid, .room-grid,
   .band, .gallery-preview, .card-row { column-gap: 12px !important; }
+}
+
+/* ---------- Horizontal storytelling tracks ---------- */
+.carousel-track {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 24px;
+  max-width: 100%;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.carousel-track::-webkit-scrollbar { display: none; }
+.carousel-track .card-media img,
+.carousel-track .image-frame img {
+  transform: scale(1.04) translateX(var(--carousel-parallax-x, 0px));
+  transition: none;
+}
+.carousel-track > * {
+  flex: 0 0 clamp(280px, 42vw, 520px);
+  grid-column: auto !important;
+  margin-top: 0 !important;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.carousel-track > .card,
+.carousel-track > .feature-card,
+.carousel-track > .room-card,
+.carousel-track > .image-frame {
+  border-radius: var(--radius-md);
+}
+.carousel-track .card-media { border-radius: var(--radius-md); }
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 16px;
+}
+.carousel-status { color: var(--body); font-size: 13px; font-weight: 600; }
+.carousel-control-buttons { display: flex; gap: 8px; }
+.carousel-arrow {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--navy);
+  transition: background-color 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+.carousel-arrow:hover:not(:disabled) { background: var(--navy); color: var(--white); }
+.carousel-arrow:disabled { cursor: default; opacity: 0.45; }
+.carousel-arrow .material-symbols-outlined { font-size: 20px; }
+
+.team-audience-track > .feature-card,
+.team-activities-track > .card,
+.facility-preview-track > .card { flex-basis: clamp(265px, 30vw, 360px); }
+.team-activities-track > .card .card-media {
+  height: clamp(200px, 24vw, 280px);
+}
+.facility-preview-track > .card:nth-child(n) .card-media {
+  height: clamp(200px, 24vw, 280px);
+}
+.room-grid > .room-card { flex-basis: clamp(500px, 50vw, 640px); }
+
+@media (max-width: 760px) {
+  .carousel-track { gap: 14px; }
+  .team-audience-track > .feature-card,
+  .team-activities-track > .card,
+  .facility-preview-track > .card { flex-basis: clamp(265px, 78vw, 340px); }
+  .room-grid > .room-card { flex-basis: clamp(270px, 78vw, 360px); }
+
+  .occasion-heading { flex-direction: column; align-items: flex-start; gap: 22px; margin-bottom: 0; }
+  .occasion-story-aside { width: 100%; min-width: 0; grid-template-columns: 1fr auto; justify-items: start; align-items: center; }
+  .occasion-story-aside .btn { grid-column: 1 / -1; }
+  .occasion-story-progress { width: min(200px, 48vw); }
+  .occasion-entry { height: auto; min-height: 0; }
+  .occasion-visual {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    padding: 24px;
+  }
+  .occasion-visual img { width: min(100%, 320px); }
+  .occasion-story-runway.is-pinned .occasion-story-stage {
+    position: relative;
+    top: auto;
+    display: flex;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+    perspective: none;
+  }
+  .occasion-story-runway.is-pinned .occasion-entry {
+    position: relative;
+    inset: auto;
+    transform: none !important;
+    opacity: 1 !important;
+    clip-path: none !important;
+    will-change: auto;
+  }
+  .occasion-caption {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    width: 100%;
+  }
+  .occasion-number { top: 22px; right: 24px; font-size: 48px; }
+  .occasion-caption .h3 { font-size: clamp(34px, 10vw, 48px); }
+  .occasion-caption .body-sm { font-size: 14px; }
+  .js-reveal .occasion-story-runway:not(.is-pinned) .occasion-visual img {
+    clip-path: inset(9% 0 0 0);
+    transform: scale(1.1);
+    transition: clip-path 0.8s var(--ease-out), transform 1s var(--ease-out);
+  }
+  .js-reveal .occasion-story-runway:not(.is-pinned) .occasion-entry.is-visible .occasion-visual img {
+    clip-path: inset(0);
+    transform: scale(1.03);
+  }
+
+  .wedding-story { padding-top: 36px; }
+  .wedding-story-heading { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .wedding-story-aside {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: 1fr auto;
+    justify-items: start;
+    align-items: center;
+  }
+  .wedding-story-aside .body-sm { grid-column: 1 / -1; }
+  .wedding-story-progress { width: min(200px, 56vw); }
+  .wedding-story-stage {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: auto;
+    overflow: visible;
+    border-radius: 0;
+    background: transparent;
+    perspective: none;
+  }
+  .wedding-venue-slide {
+    flex: 0 0 auto;
+    min-height: clamp(460px, 72vh, 620px);
+    min-height: clamp(460px, 72svh, 620px);
+    transform: none !important;
+    border-radius: var(--radius-lg);
+    opacity: 1 !important;
+    clip-path: none !important;
+    will-change: auto;
+  }
+  .wedding-venue-copy { width: 100%; padding: 28px; }
+  .wedding-venue-copy .hero-title { font-size: clamp(40px, 11vw, 58px); }
+  .wedding-venue-actions { align-items: flex-start; flex-direction: column; gap: 12px; }
 }
 
 /* ---------- Reduced motion ---------- */
@@ -1238,5 +1614,6 @@ border-top: 1px solid var(--gold);
     scroll-behavior: auto !important;
   }
   .js-reveal .reveal-target { opacity: 1; transform: none; }
+  .occasion-story-runway:not(.is-pinned) .occasion-visual img { clip-path: none; transform: none; }
   .hero-bg img { transform: none; }
 }

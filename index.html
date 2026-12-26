@@ -29,22 +29,12 @@
 
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="#home" class="nav-link" data-nav="home">Home</a>
-
-        <div class="nav-dropdown">
-          <button class="nav-link nav-button" type="button" data-nav="experiences" aria-expanded="false" aria-controls="experiences-menu">
-            Experiences
-            <span class="material-symbols-outlined">expand_more</span>
-          </button>
-          <div class="dropdown-menu" id="experiences-menu">
-            <a href="#weddings">Weddings &amp; Wedding Complexes</a>
-            <a href="#team-outings">Team Outings</a>
-            <a href="#garden">Garden Celebrations</a>
-          </div>
-        </div>
-
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+        <a href="#weddings" class="nav-link" data-nav="weddings">Weddings</a>
+        <a href="#garden" class="nav-link" data-nav="garden">Garden</a>
+        <a href="#team-outings" class="nav-link" data-nav="team-outings">Team Outings</a>
         <a href="#ac-rooms" class="nav-link" data-nav="ac-rooms">AC Rooms</a>
         <a href="#facilities" class="nav-link" data-nav="facilities">Facilities</a>
-        <a href="#food-dining" class="nav-link" data-nav="food-dining">Food &amp; Dining</a>
         <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
       </nav>
 
@@ -90,128 +80,62 @@
         </button>
       </section>
 
-      <!-- Section 2: Introduction -->
-      <section class="section section-cream">
-        <div class="container grid-12 intro-grid">
-          <div class="intro-copy">
-            <p class="eyebrow">COASTAL HOSPITALITY ON ECR</p>
-            <h2 class="h2">A Place for Every Occasion</h2>
-            <p class="body-lg">Weddings, celebrations, team outings and stays, all on Chennai's ECR.</p>
-            <a href="#facilities" class="text-link">Discover Our Grounds <span class="material-symbols-outlined">arrow_forward</span></a>
-          </div>
-          <div class="intro-media image-frame">
-            <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/8ff9466561f27b17.png" alt="Palm-lined garden pathway and cabanas at Blue Lagoon Beach Resort" />
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 3: Our Experiences -->
-      <section class="section section-sand-soft">
+      <!-- Our Experiences -->
+      <section class="section section-sand-soft" data-home-section="about-experiences">
         <div class="container">
           <div class="section-head">
             <p class="eyebrow">OUR EXPERIENCES</p>
             <h2 class="h2">Crafted Spaces for Gatherings &amp; Getaways</h2>
           </div>
-          <div class="card-row">
-            <a href="#weddings" class="card card-link">
-              <div class="card-media aspect-4-3">
-                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/ad346a96a05f4df8.png" alt="Weddings and Events at Blue Lagoon Beach Resort" />
-              </div>
-              <div class="card-body">
-                <h3 class="h3">Weddings &amp; Events</h3>
-                <p class="body-sm">Venues for ceremonies and receptions.</p>
-                <span class="text-link text-link-teal">Explore Venues <span class="material-symbols-outlined">arrow_forward</span></span>
-              </div>
-            </a>
-            <a href="#team-outings" class="card card-link">
-              <div class="card-media aspect-4-3">
-                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/b475c95c885d4c9e.png" alt="Team Outings on lush green resort lawns" />
-              </div>
-              <div class="card-body">
-                <h3 class="h3">Team Outings</h3>
-                <p class="body-sm">Activities and food packages for groups.</p>
-                <span class="text-link text-link-teal">View Activities <span class="material-symbols-outlined">arrow_forward</span></span>
-              </div>
-            </a>
-            <a href="#garden" class="card card-link">
-              <div class="card-media aspect-4-3">
-                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/e91d1836d5b57062.png" alt="Outdoor Garden Celebrations at Blue Lagoon" />
-              </div>
-              <div class="card-body">
-                <h3 class="h3">Garden Celebrations</h3>
-                <p class="body-sm">Birthdays, anniversaries and family gatherings.</p>
-                <span class="text-link text-link-teal">View Celebrations <span class="material-symbols-outlined">arrow_forward</span></span>
-              </div>
-            </a>
-            <a href="#ac-rooms" class="card card-link">
-              <div class="card-media aspect-4-3">
-                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/04d9c839f836e11f.png" alt="Comfortable AC Rooms at Blue Lagoon Beach Resort" />
-              </div>
-              <div class="card-body">
-                <h3 class="h3">AC Rooms</h3>
-                <p class="body-sm">2-bed to 8-bed rooms for every group.</p>
-                <span class="text-link text-link-teal">View Rooms <span class="material-symbols-outlined">arrow_forward</span></span>
-              </div>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 4: Wedding Venue Highlight -->
-      <section class="section section-cream">
-        <div class="container">
-          <div class="section-head-row">
-            <div class="section-head">
-              <p class="eyebrow">WEDDINGS &amp; WEDDING COMPLEXES</p>
-              <h2 class="h2">Grand Halls &amp; Coastal Beach Lawn</h2>
-              <p class="body-md">Capacities are subject to confirmation.</p>
-            </div>
-            <a href="#weddings" class="btn btn-outline-navy">Explore Venues</a>
-          </div>
-
-          <div class="grid-12 venue-grid">
-            <article class="card card-featured">
-              <div class="card-media aspect-16-10">
-                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/b8101f80faecf691.png" alt="Beach Lawn wedding venue at Blue Lagoon Beach Resort" />
-              </div>
-              <div class="featured-foot">
-                <div>
-                  <h3 class="h3 h3-lg">Beach Lawn</h3>
-                  <p class="body-sm">Open-air coastal lawn for grand receptions.</p>
+          <div class="card-row experience-stack" data-experience-stack>
+            <div class="experience-stack-stage">
+              <a href="#weddings" class="card card-link experience-stack-card">
+                <div class="card-media aspect-4-3">
+                  <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/ad346a96a05f4df8.png" alt="Weddings and Events at Blue Lagoon Beach Resort" />
                 </div>
-                <span class="chip chip-green">Capacity: 3,000</span>
-              </div>
-            </article>
-
-            <div class="venue-list">
-              <div class="venue-item">
-                <div>
-                  <h3 class="h3">Rani Mahal</h3>
-                  <p class="body-sm">Indoor hall for ceremonies and receptions.</p>
+                <div class="card-body">
+                  <h3 class="h3">Weddings</h3>
+                  <p class="body-sm">Venues for ceremonies and receptions.</p>
+                  <span class="text-link text-link-teal">Explore Wedding Venues <span class="material-symbols-outlined">arrow_forward</span></span>
                 </div>
-                <span class="chip chip-blue">500 Guests</span>
-              </div>
-              <div class="venue-item">
-                <div>
-                  <h3 class="h3">Raj Mahal</h3>
-                  <p class="body-sm">Indoor hall for muhurthams and banquets.</p>
+              </a>
+              <a href="#garden" class="card card-link experience-stack-card">
+                <div class="card-media aspect-4-3">
+                  <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/e91d1836d5b57062.png" alt="Outdoor Garden Celebrations at Blue Lagoon" />
                 </div>
-                <span class="chip chip-blue">500 Guests</span>
-              </div>
-              <div class="venue-item">
-                <div>
-                  <h3 class="h3">Prince Mahal</h3>
-                  <p class="body-sm">Indoor venue for intimate ceremonies.</p>
+                <div class="card-body">
+                  <h3 class="h3">Garden Celebrations</h3>
+                  <p class="body-sm">Birthdays, anniversaries and family gatherings.</p>
+                  <span class="text-link text-link-teal">Discover Celebrations <span class="material-symbols-outlined">arrow_forward</span></span>
                 </div>
-                <span class="chip chip-blue">300 Guests</span>
-              </div>
+              </a>
+              <a href="#team-outings" class="card card-link experience-stack-card">
+                <div class="card-media aspect-4-3">
+                  <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/b475c95c885d4c9e.png" alt="Team Outings on lush green resort lawns" />
+                </div>
+                <div class="card-body">
+                  <h3 class="h3">Team Outings</h3>
+                  <p class="body-sm">Activities and food packages for groups.</p>
+                  <span class="text-link text-link-teal">Explore Group Experiences <span class="material-symbols-outlined">arrow_forward</span></span>
+                </div>
+              </a>
+              <a href="#ac-rooms" class="card card-link experience-stack-card">
+                <div class="card-media aspect-4-3">
+                  <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/04d9c839f836e11f.png" alt="Comfortable AC Rooms at Blue Lagoon Beach Resort" />
+                </div>
+                <div class="card-body">
+                  <h3 class="h3">AC Rooms</h3>
+                  <p class="body-sm">2-bed to 8-bed rooms for every group.</p>
+                  <span class="text-link text-link-teal">Explore Accommodation <span class="material-symbols-outlined">arrow_forward</span></span>
+                </div>
+              </a>
             </div>
           </div>
         </div>
       </section>
 
       <!-- Section 5: Facilities -->
-      <section class="section section-sand-faint">
+      <section class="section section-sand-faint" data-home-section="facility-preview">
         <div class="container">
           <div class="section-head-row">
             <div class="section-head">
@@ -221,7 +145,7 @@
             <a href="#facilities" class="text-link">Explore All Facilities <span class="material-symbols-outlined">arrow_forward</span></a>
           </div>
 
-          <div class="grid-3 facility-grid">
+          <div class="grid-3 facility-grid carousel-track facility-preview-track" data-carousel data-carousel-label="resort facility" role="region" aria-label="Resort facilities" tabindex="0">
             <a href="#facilities" class="card card-link">
               <div class="card-media aspect-4-3">
                 <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/0a491911-d33a-45b8-af81-0765f2c6e56a/c9fa8e0b5a135f2c.png" alt="Swimming Pools at Blue Lagoon Beach Resort" />
@@ -262,75 +186,8 @@
         </div>
       </section>
 
-      <!-- Section 6: Food & Dining -->
-      <section class="section section-cream">
-        <div class="container grid-12 food-grid">
-          <div class="image-frame food-media">
-            <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/aab4e5f1-e23a-4c58-a596-fc04b0409692/9df554a722d56ec7.png" alt="Hospitality dining and catering setup at Blue Lagoon Beach Resort" />
-          </div>
-          <div class="food-copy">
-            <p class="eyebrow">FOOD &amp; DINING</p>
-            <h2 class="h2">Good Food, Great Gatherings</h2>
-            <p class="body-md">Catering for weddings, team outings and garden celebrations.</p>
-            <div class="mini-row">
-              <div class="mini-card">
-                <h3 class="h4">Weddings</h3>
-                <p class="body-xs">Dedicated wedding catering options</p>
-              </div>
-              <div class="mini-card">
-                <h3 class="h4">Team Outings</h3>
-                <p class="body-xs">Group meal &amp; refreshment packages</p>
-              </div>
-              <div class="mini-card">
-                <h3 class="h4">Garden Parties</h3>
-                <p class="body-xs">Custom celebration dining</p>
-              </div>
-            </div>
-            <div class="pt-12">
-              <a href="#food-dining" class="btn btn-navy">View Menus</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 8: Why Choose Us -->
-      <section class="section section-cream">
-        <div class="container">
-          <div class="section-head section-head-center">
-            <p class="eyebrow">WHY CHOOSE US</p>
-            <h2 class="h2">Designed Around Memorable Hospitality</h2>
-          </div>
-          <div class="grid-3 why-grid">
-            <div class="feature-card">
-              <h3 class="h4">Multiple Event Spaces</h3>
-              <p class="body-sm">Indoor halls and open-air beachfront lawns.</p>
-            </div>
-            <div class="feature-card">
-              <h3 class="h4">Spacious Outdoor Surroundings</h3>
-              <p class="body-sm">Lush green gardens along East Coast Road.</p>
-            </div>
-            <div class="feature-card">
-              <h3 class="h4">Recreational Facilities</h3>
-              <p class="body-sm">Pools, courts, cricket and football grounds.</p>
-            </div>
-            <div class="feature-card">
-              <h3 class="h4">Group-Friendly Experiences</h3>
-              <p class="body-sm">For companies, schools, colleges and families.</p>
-            </div>
-            <div class="feature-card">
-              <h3 class="h4">Accommodation Options</h3>
-              <p class="body-sm">Air-conditioned rooms from 2 to 8 beds.</p>
-            </div>
-            <div class="feature-card">
-              <h3 class="h4">Food Packages for Different Occasions</h3>
-              <p class="body-sm">Menus for weddings, outings and celebrations.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 9: Final CTA -->
-      <section class="final-cta">
+      <!-- Final CTA -->
+      <section class="final-cta" data-home-section="contact-cta">
         <div class="container final-cta-inner">
           <h2 class="h2 h2-light">Plan Your Next Celebration.</h2>
           <p class="body-md body-light">Check availability, plan a group outing or book a stay.</p>
@@ -345,102 +202,96 @@
     <!-- =====================================================
          PAGE: GARDEN CELEBRATIONS (Experiences)
          ===================================================== -->
-    <section class="page" id="garden" hidden>
-      <section class="hero hero-sub">
-        <div class="hero-bg" aria-hidden="true">
-          <img fetchpriority="high" decoding="async" src="https://www.figma.com/api/mcp/asset/b62bbb8e-a82d-4732-987b-b0f52560996e/f53b66ce8d1a49db.png" alt="" />
-        </div>
-        <div class="hero-overlay" aria-hidden="true"></div>
-        <div class="container hero-content">
-          <div class="hero-copy">
-            <p class="eyebrow eyebrow-light">GARDEN CELEBRATIONS</p>
-            <h1 class="hero-title hero-title-sub">Celebrate Under<br />Open Skies.</h1>
-            <p class="hero-text">Birthdays, anniversaries and family gatherings in a garden setting.</p>
-          </div>
-        </div>
-      </section>
+    <section class="page" id="garden">
+      <section class="section section-cream garden-occasions" id="occasions">
+        <div class="occasion-story-runway" data-occasion-story>
+          <div class="occasion-story-stage" data-occasion-stage role="region" aria-label="Garden celebration occasions">
+            <header class="occasion-heading">
+              <div>
+                <p class="eyebrow">OCCASIONS</p>
+                <h2 class="h2">Celebrations We Host</h2>
+                <p class="body-md">Open-air settings for milestones, reunions and parties worth gathering for.</p>
+              </div>
+              <div class="occasion-story-aside">
+                <a href="#contact" class="btn btn-outline-light">Plan Your Celebration</a>
+                <span class="occasion-story-count" data-occasion-count aria-live="polite">01 / 05</span>
+                <div class="occasion-story-progress" role="progressbar" aria-label="Occasion progress" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" data-occasion-progress>
+                  <span data-occasion-progress-fill></span>
+                </div>
+              </div>
+            </header>
 
-      <section class="section section-cream">
-        <div class="container">
-          <div class="section-head section-head-center">
-            <p class="eyebrow">OCCASIONS</p>
-            <h2 class="h2">Celebrations We Host</h2>
+            <article class="occasion-entry occasion-birthday">
+              <figure class="occasion-visual">
+                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/b62bbb8e-a82d-4732-987b-b0f52560996e/f53b66ce8d1a49db.png" alt="Evening garden party setup" />
+                <figcaption class="occasion-caption">
+                  <span class="occasion-index" aria-hidden="true">01</span>
+                  <h3 class="h3">Birthday Celebrations</h3>
+                  <p class="body-sm">Milestone parties for children and adults.</p>
+                  <a class="occasion-cta" href="#contact" aria-label="Plan a birthday celebration">
+                    <span>Plan this celebration</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </figcaption>
+              </figure>
+            </article>
+            <article class="occasion-entry occasion-anniversary">
+              <figure class="occasion-visual">
+                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/b62bbb8e-a82d-4732-987b-b0f52560996e/257b9bb1c9611df8.png" alt="Garden party dining setup" />
+                <figcaption class="occasion-caption">
+                  <span class="occasion-index" aria-hidden="true">02</span>
+                  <h3 class="h3">Anniversary Parties</h3>
+                  <p class="body-sm">Evening dinners and family toasts.</p>
+                  <a class="occasion-cta" href="#contact" aria-label="Plan an anniversary party">
+                    <span>Plan this celebration</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </figcaption>
+              </figure>
+            </article>
+            <article class="occasion-entry occasion-family">
+              <figure class="occasion-visual">
+                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/b62bbb8e-a82d-4732-987b-b0f52560996e/9bad8b9c887b9a3f.png" alt="Lush garden pathway" />
+                <figcaption class="occasion-caption">
+                  <span class="occasion-index" aria-hidden="true">03</span>
+                  <h3 class="h3">Family Gatherings</h3>
+                  <p class="body-sm">Reunions and weekend lunches.</p>
+                  <a class="occasion-cta" href="#contact" aria-label="Plan a family gathering">
+                    <span>Plan this celebration</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </figcaption>
+              </figure>
+            </article>
+            <article class="occasion-entry occasion-private">
+              <figure class="occasion-visual">
+                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/b62bbb8e-a82d-4732-987b-b0f52560996e/f53b66ce8d1a49db.png" alt="Evening garden party setup" />
+                <figcaption class="occasion-caption">
+                  <span class="occasion-index" aria-hidden="true">04</span>
+                  <h3 class="h3">Private Parties</h3>
+                  <p class="body-sm">Dedicated garden spaces.</p>
+                  <a class="occasion-cta" href="#contact" aria-label="Plan a private party">
+                    <span>Plan this celebration</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </figcaption>
+              </figure>
+            </article>
+            <article class="occasion-entry occasion-outdoor">
+              <figure class="occasion-visual">
+                <figcaption class="occasion-caption">
+                  <span class="occasion-index" aria-hidden="true">05</span>
+                  <h3 class="h3">Outdoor Celebrations</h3>
+                  <p class="body-sm">Open-air festivities by the coast.</p>
+                  <a class="occasion-cta" href="#contact" aria-label="Plan an outdoor celebration">
+                    <span>Plan this celebration</span>
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </figcaption>
+              </figure>
+            </article>
+            <div class="occasion-story-rail" data-occasion-rail role="group" aria-label="Browse occasions" aria-hidden="true"></div>
           </div>
-          <div class="grid-3 feature-grid">
-            <div class="feature-card">
-              <h3 class="h4">Birthday Celebrations</h3>
-              <p class="body-sm">Milestone parties for children and adults.</p>
-            </div>
-            <div class="feature-card">
-              <h3 class="h4">Anniversary Parties</h3>
-              <p class="body-sm">Evening dinners and family toasts.</p>
-            </div>
-            <div class="feature-card">
-              <h3 class="h4">Family Gatherings</h3>
-              <p class="body-sm">Reunions and weekend lunches.</p>
-            </div>
-            <div class="feature-card">
-              <h3 class="h4">Private Parties</h3>
-              <p class="body-sm">Dedicated garden spaces.</p>
-            </div>
-            <div class="feature-card">
-              <h3 class="h4">Outdoor Celebrations</h3>
-              <p class="body-sm">Open-air festivities by the coast.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-sand-soft">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">VENUE HIGHLIGHTS</p>
-            <h2 class="h2">Lush Lawns for Day and Evening Parties</h2>
-            <p class="body-md">Palm-shaded lawns for picnics and fairy-lit evening parties.</p>
-          </div>
-          <div class="grid-3 gallery-strip">
-            <div class="image-frame aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/b62bbb8e-a82d-4732-987b-b0f52560996e/f53b66ce8d1a49db.png" alt="Evening garden party setup" /></div>
-            <div class="image-frame aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/b62bbb8e-a82d-4732-987b-b0f52560996e/9bad8b9c887b9a3f.png" alt="Lush garden pathway" /></div>
-            <div class="image-frame aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/b62bbb8e-a82d-4732-987b-b0f52560996e/257b9bb1c9611df8.png" alt="Garden party dining setup" /></div>
-          </div>
-          <div class="grid-2 info-grid">
-            <div class="info-card">
-              <h3 class="h4">Food Packages</h3>
-              <p class="body-sm">[Garden party menu details and catering packages to be added upon confirmation.]</p>
-            </div>
-            <div class="info-card">
-              <h3 class="h4">Pricing Information</h3>
-              <p class="body-sm">[Garden venue tariff and package pricing to be confirmed based on event date and guest count.]</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-cream">
-        <div class="container narrow">
-          <div class="section-head section-head-center">
-            <p class="eyebrow">GARDEN CELEBRATION ENQUIRY</p>
-            <h2 class="h2">Plan Your Celebration</h2>
-            <p class="body-md">Tell us the date and number of guests.</p>
-          </div>
-          <form class="enquiry-form" data-form>
-            <div class="form-grid">
-              <label class="field"><span>Full Name</span><input type="text" placeholder="Your full name" required /></label>
-              <label class="field"><span>Phone Number</span><input type="tel" placeholder="+91 98XXX XXXXX" required /></label>
-              <label class="field field-full"><span>Celebration Type</span>
-                <select>
-                  <option>Birthday Celebration</option>
-                  <option>Anniversary Party</option>
-                  <option>Family Gathering</option>
-                  <option>Private Party</option>
-                  <option>Outdoor Celebration</option>
-                </select>
-              </label>
-              <label class="field field-full"><span>Preferred Date</span><input type="date" /></label>
-              <label class="field field-full"><span>Message</span><textarea rows="4" placeholder="Estimated guest count and celebration preferences"></textarea></label>
-            </div>
-            <button class="btn btn-navy btn-block" type="submit">Enquire Now</button>
-          </form>
         </div>
       </section>
     </section>
@@ -448,7 +299,7 @@
     <!-- =====================================================
          PAGE: TEAM OUTINGS (Group Experiences)
          ===================================================== -->
-    <section class="page" id="team-outings" hidden>
+    <section class="page" id="team-outings">
       <section class="hero hero-sub">
         <div class="hero-bg" aria-hidden="true">
           <img fetchpriority="high" decoding="async" src="https://www.figma.com/api/mcp/asset/abf28bb0-6a06-462f-a464-1f7fce875638/a809cb5bac1b1b50.png" alt="" />
@@ -469,7 +320,7 @@
             <p class="eyebrow">WHO WE HOST</p>
             <h2 class="h2">Who Can Organise Outings</h2>
           </div>
-          <div class="grid-3 feature-grid">
+          <div class="grid-3 feature-grid carousel-track team-audience-track" data-carousel data-carousel-label="group type" role="region" aria-label="Groups hosted for team outings" tabindex="0">
             <div class="feature-card"><h3 class="h4">Corporate Teams</h3><p class="body-sm">Offsites, team-building and retreats.</p></div>
             <div class="feature-card"><h3 class="h4">Schools</h3><p class="body-sm">Supervised recreation and day picnics.</p></div>
             <div class="feature-card"><h3 class="h4">Colleges</h3><p class="body-sm">Department outings and sports days.</p></div>
@@ -486,7 +337,7 @@
             <h2 class="h2">Outdoor Sports &amp; Recreation</h2>
             <p class="body-sm">Facility access varies by package and booking confirmation.</p>
           </div>
-          <div class="grid-3 facility-grid">
+          <div class="grid-3 facility-grid carousel-track team-activities-track" data-carousel data-carousel-label="activity" role="region" aria-label="Team outing activities" tabindex="0">
             <div class="card"><div class="card-media aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/abf28bb0-6a06-462f-a464-1f7fce875638/4a1c142f022bd695.png" alt="Swimming pools" /></div><div class="card-body card-body-sm"><h3 class="h3">Swimming Pools</h3></div></div>
             <div class="card"><div class="card-media aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/abf28bb0-6a06-462f-a464-1f7fce875638/c78dc4c47639fead.png" alt="Volleyball court" /></div><div class="card-body card-body-sm"><h3 class="h3">Volleyball</h3></div></div>
             <div class="card"><div class="card-media aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/abf28bb0-6a06-462f-a464-1f7fce875638/c78dc4c47639fead.png" alt="Shuttle and badminton courts" /></div><div class="card-body card-body-sm"><h3 class="h3">Shuttle / Badminton</h3></div></div>
@@ -526,188 +377,106 @@
               <h3 class="h4">Team Outing Food Menu</h3>
               <p class="body-sm">[Team Outing menu items and refreshment details to be added. Dedicated group dining arrangements are available upon confirmation.]</p>
             </div>
-            <a href="#food-dining" class="btn btn-navy">View Food &amp; Dining</a>
           </div>
         </div>
       </section>
 
-      <section class="section section-sand-soft">
-        <div class="container narrow">
-          <div class="section-head section-head-center">
-            <p class="eyebrow">GROUP OUTING ENQUIRY</p>
-            <h2 class="h2">Plan Your Group Outing</h2>
-            <p class="body-md">Tell us your group size and preferred date.</p>
-          </div>
-          <form class="enquiry-form" data-form>
-            <div class="form-grid">
-              <label class="field"><span>Contact Name</span><input type="text" placeholder="Your full name" required /></label>
-              <label class="field"><span>Phone Number</span><input type="tel" placeholder="+91 98XXX XXXXX" required /></label>
-              <label class="field"><span>Group Type</span>
-                <select>
-                  <option>Corporate Team</option>
-                  <option>School</option>
-                  <option>College</option>
-                  <option>Association</option>
-                  <option>Friends &amp; Groups</option>
-                </select>
-              </label>
-              <label class="field"><span>Estimated Group Size</span><input type="text" placeholder="e.g. 40" /></label>
-              <label class="field field-full"><span>Preferred Date</span><input type="date" /></label>
-              <label class="field field-full"><span>Message</span><textarea rows="4" placeholder="Preferred date, activities of interest, or catering requirements"></textarea></label>
-            </div>
-            <button class="btn btn-navy btn-block" type="submit">Send Group Enquiry</button>
-          </form>
-        </div>
-      </section>
     </section>
 
     <!-- =====================================================
          PAGE: WEDDINGS & WEDDING COMPLEXES
          ===================================================== -->
-    <section class="page" id="weddings" hidden>
-      <section class="hero hero-sub">
-        <div class="hero-bg" aria-hidden="true">
-          <img fetchpriority="high" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/b8101f80faecf691.png" alt="" />
-        </div>
-        <div class="hero-overlay" aria-hidden="true"></div>
-        <div class="container hero-content">
-          <div class="hero-copy">
-            <p class="eyebrow eyebrow-light">WEDDINGS &amp; WEDDING COMPLEXES</p>
-            <h1 class="hero-title hero-title-sub">Your Special Day,<br />Beautifully Hosted.</h1>
-            <p class="hero-text">Four venues for ceremonies, receptions and celebrations.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-cream">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">OUR VENUES</p>
-            <h2 class="h2">Wedding Complexes &amp; Beach Lawn</h2>
-            <p class="body-sm">Capacities are subject to confirmation.</p>
-          </div>
-          <div class="grid-2 venue-page-grid">
-            <article class="card">
-              <div class="card-media aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/53d09aba59f63327.png" alt="Rani Mahal wedding hall" /></div>
-              <div class="card-body">
-                <h3 class="h3">Rani Mahal</h3>
-                <span class="chip chip-blue">Capacity: 500</span>
-                <p class="body-sm">Indoor hall for ceremonies and receptions.</p>
-                <a href="#contact" class="btn btn-outline-navy">Enquire Now</a>
-              </div>
-            </article>
-            <article class="card">
-              <div class="card-media aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/53d09aba59f63327.png" alt="Raj Mahal wedding hall" /></div>
-              <div class="card-body">
-                <h3 class="h3">Raj Mahal</h3>
-                <span class="chip chip-blue">Capacity: 500</span>
-                <p class="body-sm">Indoor hall for muhurthams and banquets.</p>
-                <a href="#contact" class="btn btn-outline-navy">Enquire Now</a>
-              </div>
-            </article>
-            <article class="card">
-              <div class="card-media aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/53d09aba59f63327.png" alt="Prince Mahal wedding hall" /></div>
-              <div class="card-body">
-                <h3 class="h3">Prince Mahal</h3>
-                <span class="chip chip-blue">Capacity: 300</span>
-                <p class="body-sm">Indoor venue for intimate ceremonies.</p>
-                <a href="#contact" class="btn btn-outline-navy">Enquire Now</a>
-              </div>
-            </article>
-            <article class="card">
-              <div class="card-media aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/b8101f80faecf691.png" alt="Beach Lawn outdoor coastal venue" /></div>
-              <div class="card-body">
-                <h3 class="h3">Beach Lawn</h3>
-                <span class="chip chip-green">Capacity: 3,000</span>
-                <p class="body-sm">Open-air coastal lawn for grand receptions.</p>
-                <a href="#contact" class="btn btn-outline-navy">Enquire Now</a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-sand-soft">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">LISTED VENUE FEATURES</p>
-            <h2 class="h2">Supporting Facilities</h2>
-            <p class="body-sm">Listed for wedding complexes, confirmed per venue and date.</p>
-          </div>
-          <div class="grid-4 feature-grid">
-            <div class="feature-card"><h3 class="h4">Dining Facilities</h3><p class="body-sm">Dining spaces for wedding feasts.</p></div>
-            <div class="feature-card"><h3 class="h4">Attached AC Rooms</h3><p class="body-sm">Guest and bridal suite access.</p></div>
-            <div class="feature-card"><h3 class="h4">Kitchen Facilities</h3><p class="body-sm">On-site kitchen for catering prep.</p></div>
-            <div class="feature-card"><h3 class="h4">Parking Facilities</h3><p class="body-sm">Guest parking on resort grounds.</p></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-cream">
-        <div class="container grid-3 wedding-info">
-          <div class="info-card">
-            <h3 class="h4">Wedding Gallery</h3>
-            <div class="image-frame aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/729148e6bc967f61.png" alt="Outdoor reception setup" /></div>
-          </div>
-          <div class="info-card">
-            <h3 class="h4">Food &amp; Catering Information</h3>
-            <p class="body-sm">[Wedding menu details and catering inclusions to be added. Please enquire with our team for confirmed options.]</p>
-            <a href="#food-dining" class="text-link">View Food &amp; Dining <span class="material-symbols-outlined">arrow_forward</span></a>
-            <div class="image-frame aspect-4-3 mt-16"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/257b9bb1c9611df8.png" alt="Wedding catering presentation" /></div>
-          </div>
-          <div class="info-card">
-            <h3 class="h4">Venue Pricing &amp; Packages</h3>
-            <p class="body-sm">[Venue tariff and wedding package details to be confirmed based on venue selection, season, and guest count.]</p>
-            <p class="body-sm body-strong">Custom quotes available on enquiry</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-sand-soft">
-        <div class="container narrow">
-          <div class="section-head section-head-center">
-            <p class="eyebrow">QUESTIONS &amp; ANSWERS</p>
-            <h2 class="h2">Frequently Asked Questions</h2>
-          </div>
-          <ul class="faq-list">
-            <li class="faq-item"><span>How do we confirm venue capacity and availability?</span><span class="material-symbols-outlined">expand_more</span></li>
-            <li class="faq-item"><span>Are attached AC rooms and dining halls included?</span><span class="material-symbols-outlined">expand_more</span></li>
-            <li class="faq-item"><span>Can we schedule a resort visit before booking?</span><span class="material-symbols-outlined">expand_more</span></li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="section section-cream">
-        <div class="container narrow">
-          <div class="section-head section-head-center">
-            <h2 class="h2">Wedding Venue Enquiry</h2>
-            <p class="body-md">Share your date and guest count. Our events team will respond.</p>
-          </div>
-          <form class="enquiry-form" data-form>
-            <div class="form-grid">
-              <label class="field"><span>Full Name</span><input type="text" placeholder="Your full name" required /></label>
-              <label class="field"><span>Phone Number</span><input type="tel" placeholder="+91 98XXX XXXXX" required /></label>
-              <label class="field"><span>Preferred Venue</span>
-                <select>
-                  <option>Rani Mahal (500 capacity)</option>
-                  <option>Raj Mahal (500 capacity)</option>
-                  <option>Prince Mahal (300 capacity)</option>
-                  <option>Beach Lawn (3,000 capacity)</option>
-                </select>
-              </label>
-              <label class="field"><span>Preferred Date</span><input type="date" /></label>
-              <label class="field field-full"><span>Event Notes</span><textarea rows="4" placeholder="Tell us about your ceremony, estimated guest count, or questions"></textarea></label>
+    <section class="page" id="weddings">
+      <section class="section section-sand-soft wedding-story">
+        <div class="container wedding-story-container">
+          <header class="wedding-story-heading">
+            <div>
+              <p class="eyebrow">WEDDINGS &amp; WEDDING COMPLEXES</p>
+              <h1 class="h2">Your Special Day,<br />Beautifully Hosted.</h1>
+              <p class="body-md">Four venues for ceremonies, receptions and celebrations.</p>
             </div>
-            <button class="btn btn-navy btn-block" type="submit">Send Wedding Enquiry</button>
-          </form>
+            <div class="wedding-story-aside">
+              <p class="body-sm">Capacities are subject to confirmation.</p>
+              <span class="wedding-story-count" data-wedding-count aria-live="polite">01 / 04</span>
+              <div class="wedding-story-progress" role="progressbar" aria-label="Wedding venue progress" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" data-wedding-progress>
+                <span data-wedding-progress-fill></span>
+              </div>
+            </div>
+          </header>
+
+          <div class="wedding-story-runway" data-wedding-story>
+          <div class="wedding-story-stage" data-wedding-stage role="region" aria-label="Wedding venues">
+            <article class="wedding-venue-slide" data-venue-index="0">
+              <div class="wedding-venue-image wedding-venue-image-raja">
+                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/53d09aba59f63327.png" alt="Raja Mahal wedding hall" />
+              </div>
+              <div class="wedding-venue-overlay" aria-hidden="true"></div>
+              <div class="wedding-venue-copy">
+                <p class="eyebrow eyebrow-light">INDOOR WEDDING HALL</p>
+                <h2 class="hero-title">Raja Mahal</h2>
+                <p class="body-md body-light">Indoor hall for muhurthams and banquets.</p>
+                <div class="wedding-venue-actions">
+                  <span class="chip chip-blue">Capacity: 500</span>
+                  <a href="#contact" class="btn btn-outline-light">Enquire Now <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="wedding-venue-slide" data-venue-index="1">
+              <div class="wedding-venue-image">
+                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/53d09aba59f63327.png" alt="Rani Mahal wedding hall" />
+              </div>
+              <div class="wedding-venue-overlay" aria-hidden="true"></div>
+              <div class="wedding-venue-copy">
+                <p class="eyebrow eyebrow-light">INDOOR WEDDING HALL</p>
+                <h2 class="hero-title">Rani Mahal</h2>
+                <p class="body-md body-light">Indoor hall for ceremonies and receptions.</p>
+                <div class="wedding-venue-actions">
+                  <span class="chip chip-blue">Capacity: 500</span>
+                  <a href="#contact" class="btn btn-outline-light">Enquire Now <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="wedding-venue-slide" data-venue-index="2">
+              <div class="wedding-venue-image wedding-venue-image-prince">
+                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/53d09aba59f63327.png" alt="Prince Mahal wedding hall" />
+              </div>
+              <div class="wedding-venue-overlay" aria-hidden="true"></div>
+              <div class="wedding-venue-copy">
+                <p class="eyebrow eyebrow-light">INTIMATE CELEBRATIONS</p>
+                <h2 class="hero-title">Prince Mahal</h2>
+                <p class="body-md body-light">Indoor venue for intimate ceremonies.</p>
+                <div class="wedding-venue-actions">
+                  <span class="chip chip-blue">Capacity: 300</span>
+                  <a href="#contact" class="btn btn-outline-light">Enquire Now <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+                </div>
+              </div>
+            </article>
+            <article class="wedding-venue-slide" data-venue-index="3">
+              <div class="wedding-venue-image">
+                <img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/c61161e9-c567-45ae-8b15-c3bb7b4c61a4/b8101f80faecf691.png" alt="Beach Lawn outdoor coastal venue" />
+              </div>
+              <div class="wedding-venue-overlay" aria-hidden="true"></div>
+              <div class="wedding-venue-copy">
+                <p class="eyebrow eyebrow-light">AN OPEN-AIR COASTAL VENUE</p>
+                <h2 class="hero-title">Beach Lawn</h2>
+                <p class="body-md body-light">Open-air coastal lawn for grand receptions.</p>
+                <div class="wedding-venue-actions">
+                  <span class="chip chip-green">Capacity: 3,000</span>
+                  <a href="#contact" class="btn btn-outline-light">Enquire Now <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+          </div>
         </div>
       </section>
+
     </section>
 
     <!-- =====================================================
          PAGE: AC ROOMS
          ===================================================== -->
-    <section class="page" id="ac-rooms" hidden>
+    <section class="page" id="ac-rooms">
       <section class="hero hero-sub">
         <div class="hero-bg" aria-hidden="true">
           <img fetchpriority="high" decoding="async" src="https://www.figma.com/api/mcp/asset/07314cdb-0811-4760-ac74-56a599c42a5b/c65f0f6a0bf33388.png" alt="" />
@@ -728,7 +497,7 @@
             <p class="eyebrow">ROOM CATEGORIES</p>
             <h2 class="h2">Choose Your Room</h2>
           </div>
-          <div class="grid-3 room-grid">
+          <div class="grid-3 room-grid carousel-track" data-carousel data-carousel-label="room category" role="region" aria-label="AC room categories" tabindex="0">
             <div class="room-card">
               <h3 class="h3">2-Bed AC Rooms</h3>
               <p class="body-sm body-strong">2 Beds</p>
@@ -769,56 +538,20 @@
       </section>
 
       <section class="section section-sand-soft">
-        <div class="container grid-2 info-grid">
+        <div class="container info-grid">
           <div class="info-card">
             <h3 class="h4">Room Amenities &amp; Availability</h3>
             <p class="body-sm">[Confirmed room amenities, check-in/check-out timings, and seasonal tariffs will be shared upon enquiry.]</p>
           </div>
-          <div class="info-card">
-            <h3 class="h4">Frequently Asked Questions</h3>
-            <ul class="faq-list faq-list-compact">
-              <li class="faq-item"><span>Which room sizes are available?</span><span class="material-symbols-outlined">expand_more</span></li>
-              <li class="faq-item"><span>How do we confirm room rates and amenities?</span><span class="material-symbols-outlined">expand_more</span></li>
-            </ul>
-          </div>
-        </div>
-        <div class="container gallery-strip-2">
-          <div class="image-frame aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/07314cdb-0811-4760-ac74-56a599c42a5b/c65f0f6a0bf33388.png" alt="AC room interior" /></div>
-          <div class="image-frame aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/07314cdb-0811-4760-ac74-56a599c42a5b/c6c5a66c94242c83.png" alt="Family AC suite" /></div>
         </div>
       </section>
 
-      <section class="section section-cream">
-        <div class="container narrow">
-          <div class="section-head section-head-center">
-            <h2 class="h2">Room Booking Enquiry</h2>
-            <p class="body-md">Choose a room and check-in date to check availability.</p>
-          </div>
-          <form class="enquiry-form" data-form>
-            <div class="form-grid">
-              <label class="field"><span>Full Name</span><input type="text" placeholder="Your full name" required /></label>
-              <label class="field"><span>Phone Number</span><input type="tel" placeholder="+91 98XXX XXXXX" required /></label>
-              <label class="field field-full"><span>Room Category</span>
-                <select>
-                  <option>2-Bed AC Rooms</option>
-                  <option>3-Bed AC Rooms</option>
-                  <option>4-Bed AC Rooms</option>
-                  <option>6-Bed AC Rooms</option>
-                  <option>8-Bed AC Rooms</option>
-                </select>
-              </label>
-              <label class="field field-full"><span>Check-in Date</span><input type="date" /></label>
-            </div>
-            <button class="btn btn-navy btn-block" type="submit">Send Room Enquiry</button>
-          </form>
-        </div>
-      </section>
     </section>
 
     <!-- =====================================================
          PAGE: FACILITIES
          ===================================================== -->
-    <section class="page" id="facilities" hidden>
+    <section class="page" id="facilities">
       <section class="page-header">
         <div class="container">
           <p class="eyebrow">RESORT FACILITIES</p>
@@ -827,158 +560,12 @@
         </div>
       </section>
 
-      <!-- Band 1: Water & Leisure -->
-      <section class="section section-cream">
-        <div class="container band band-full">
-          <div class="image-frame aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/0a491911-d33a-45b8-af81-0765f2c6e56a/c9fa8e0b5a135f2c.png" alt="Swimming Pools at Blue Lagoon Beach Resort" /></div>
-          <div class="band-copy">
-            <p class="eyebrow">WATER &amp; LEISURE</p>
-            <h2 class="h2">Swimming Pools</h2>
-            <p class="body-md">Pools framed by palms and open coastal skies.</p>
-            <a href="#contact" class="text-link">Enquire About Pool Access <span class="material-symbols-outlined">arrow_forward</span></a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Band 2: Court Sports -->
-      <section class="section section-sand-soft">
-        <div class="container grid-2 band band-reverse">
-          <div class="band-copy">
-            <p class="eyebrow">COURT SPORTS</p>
-            <h2 class="h2">Volleyball &amp; Shuttle / Badminton Courts</h2>
-            <div class="sub-item">
-              <h3 class="h4">Volleyball Court</h3>
-              <p class="body-sm">For corporate matches and group games.</p>
-            </div>
-            <div class="sub-item">
-              <h3 class="h4">Shuttle / Badminton Courts</h3>
-              <p class="body-sm">Outdoor courts for casual rallies.</p>
-            </div>
-            <a href="#team-outings" class="text-link">Explore Team Outings <span class="material-symbols-outlined">arrow_forward</span></a>
-          </div>
-          <div class="image-frame aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/0a491911-d33a-45b8-af81-0765f2c6e56a/5dc8b7e27b83e919.png" alt="Volleyball and Shuttle Badminton courts" /></div>
-        </div>
-      </section>
-
-      <!-- Band 3: Open Field Sports -->
-      <section class="section section-cream">
-        <div class="container grid-2 band">
-          <div class="image-frame aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/0a491911-d33a-45b8-af81-0765f2c6e56a/77f1a4abac2788d9.png" alt="Football and Cricket Grounds" /></div>
-          <div class="band-copy">
-            <p class="eyebrow">OPEN FIELD SPORTS</p>
-            <h2 class="h2">Football &amp; Cricket Grounds</h2>
-            <div class="sub-item">
-              <h3 class="h4">Football Ground</h3>
-              <p class="body-sm">Open turf for five-a-side and group games.</p>
-            </div>
-            <div class="sub-item">
-              <h3 class="h4">Cricket Ground</h3>
-              <p class="body-sm">Ground for corporate and alumni matches.</p>
-            </div>
-            <a href="#team-outings" class="text-link">Book a Group Day Out <span class="material-symbols-outlined">arrow_forward</span></a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Band 4: Gardens, Venues & Accommodation -->
-      <section class="section section-sand-soft">
-        <div class="container">
-          <div class="trio-grid">
-            <div class="card">
-              <div class="card-media aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/0a491911-d33a-45b8-af81-0765f2c6e56a/eccca1b47b3bfbfc.png" alt="Green Garden Spaces" /></div>
-              <div class="card-body">
-                <h3 class="h3">Green Garden Spaces</h3>
-                <p class="body-sm">Lawns for picnics and celebrations.</p>
-                <a href="#garden" class="text-link">Explore Gardens <span class="material-symbols-outlined">arrow_forward</span></a>
-              </div>
-            </div>
-            <div class="card">
-              <div class="card-media aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/0a491911-d33a-45b8-af81-0765f2c6e56a/de53f02ccb643fe8.png" alt="Event and Wedding Spaces" /></div>
-              <div class="card-body">
-                <h3 class="h3">Event &amp; Wedding Spaces</h3>
-                <p class="body-sm">Four venues for grand gatherings.</p>
-                <a href="#weddings" class="text-link">Explore Venues <span class="material-symbols-outlined">arrow_forward</span></a>
-              </div>
-            </div>
-            <div class="card">
-              <div class="card-media aspect-4-3"><img loading="lazy" decoding="async" src="https://www.figma.com/api/mcp/asset/0a491911-d33a-45b8-af81-0765f2c6e56a/7813e394bb6d5289.png" alt="Resort Accommodation" /></div>
-              <div class="card-body">
-                <h3 class="h3">Accommodation</h3>
-                <p class="body-sm">2 to 8 bed AC rooms.</p>
-                <a href="#ac-rooms" class="text-link">Explore AC Rooms <span class="material-symbols-outlined">arrow_forward</span></a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </section>
-
-    <!-- =====================================================
-         PAGE: FOOD & DINING
-         ===================================================== -->
-    <section class="page" id="food-dining" hidden>
-      <section class="hero hero-sub">
-        <div class="hero-bg" aria-hidden="true">
-          <img fetchpriority="high" decoding="async" src="https://www.figma.com/api/mcp/asset/d9f1a60d-edac-4a2a-8859-d65487ed5d34/9df554a722d56ec7.png" alt="" />
-        </div>
-        <div class="hero-overlay" aria-hidden="true"></div>
-        <div class="container hero-content">
-          <div class="hero-copy">
-            <p class="eyebrow eyebrow-light">FOOD &amp; DINING</p>
-            <h1 class="hero-title hero-title-sub">Dining for Every<br />Occasion.</h1>
-            <p class="hero-text">Catering for weddings, team outings and garden celebrations.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-cream">
-        <div class="container">
-          <div class="menu-docs">
-            <div>
-              <h2 class="h3">Menu Documents &amp; Confirmation</h2>
-              <p class="body-sm">Menu PDFs will be shared once supplied. Prices are pending confirmation.</p>
-            </div>
-            <a href="#contact" class="btn btn-outline-navy">Request Custom Menu</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-sand-soft">
-        <div class="container">
-          <div class="menu-grid">
-            <div class="menu-block">
-              <h2 class="h3">Wedding Food Menu</h2>
-              <p class="eyebrow">Events</p>
-              <div class="menu-item"><h3 class="h4">[Menu Category &amp; Item]</h3><p class="body-xs">[Price to be confirmed]</p><p class="body-sm">[Menu details to be added for wedding breakfast, lunch, or reception dinner]</p></div>
-              <div class="menu-item"><h3 class="h4">[Additional Wedding Courses]</h3><p class="body-xs">[Price to be confirmed]</p><p class="body-sm">[Menu details to be added]</p></div>
-            </div>
-            <div class="menu-block">
-              <h2 class="h3">Team Outing Food Menu</h2>
-              <p class="eyebrow">Groups</p>
-              <div class="menu-item"><h3 class="h4">[Menu Category &amp; Item]</h3><p class="body-xs">[Price to be confirmed]</p><p class="body-sm">[Menu details to be added for corporate and college day-outing buffets]</p></div>
-              <div class="menu-item"><h3 class="h4">[Refreshments &amp; High Tea]</h3><p class="body-xs">[Price to be confirmed]</p><p class="body-sm">[Menu details to be added]</p></div>
-            </div>
-            <div class="menu-block">
-              <h2 class="h3">Garden Party Food Menu</h2>
-              <p class="eyebrow">Celebrations</p>
-              <div class="menu-item"><h3 class="h4">[Menu Category &amp; Item]</h3><p class="body-xs">[Price to be confirmed]</p><p class="body-sm">[Menu details to be added for birthday, anniversary, and family celebrations]</p></div>
-              <div class="menu-item"><h3 class="h4">[Evening Starters &amp; Dinner]</h3><p class="body-xs">[Price to be confirmed]</p><p class="body-sm">[Menu details to be added]</p></div>
-            </div>
-            <div class="menu-block">
-              <h2 class="h3">Other Dining Options</h2>
-              <p class="eyebrow">Resort Dining</p>
-              <div class="menu-item"><h3 class="h4">[Weekend Buffet &amp; Weekday Dining]</h3><p class="body-xs">[Price to be confirmed]</p><p class="body-sm">[Menu details to be added for staying guests and walk-in family dining]</p></div>
-              <div class="menu-item"><h3 class="h4">[Room &amp; A La Carte Options]</h3><p class="body-xs">[Price to be confirmed]</p><p class="body-sm">[Menu details to be added]</p></div>
-            </div>
-          </div>
-        </div>
-      </section>
     </section>
 
     <!-- =====================================================
          PAGE: CONTACT & ENQUIRY
          ===================================================== -->
-    <section class="page" id="contact" hidden>
+    <section class="page" id="contact">
       <section class="page-header">
         <div class="container">
           <p class="eyebrow">CONTACT &amp; ENQUIRY</p>
@@ -1040,11 +627,15 @@
                   <label class="field"><span>Phone Number</span><input type="tel" placeholder="+91 98XXX XXXXX" required /></label>
                   <label class="field"><span>Email Address (Optional)</span><input type="email" placeholder="you@example.com" /></label>
                   <label class="field"><span>Service Interested In</span>
-                    <select>
-                      <option>Wedding</option>
+                    <select required>
+                      <option value="" disabled selected>Select a service</option>
+                      <option>Weddings &amp; Wedding Venues</option>
                       <option>Team Outing</option>
                       <option>Garden Celebration</option>
                       <option>AC Room</option>
+                      <option>Facilities</option>
+                      <option>Food &amp; Dining</option>
+                      <option>General Enquiry / Other</option>
                     </select>
                   </label>
                   <label class="field"><span>Preferred Date</span><input type="date" /></label>
@@ -1082,7 +673,6 @@
             <li><a href="#home">Home</a></li>
             <li><a href="#ac-rooms">AC Rooms</a></li>
             <li><a href="#facilities">Facilities</a></li>
-            <li><a href="#food-dining">Food &amp; Dining</a></li>
             <li><a href="#contact">Contact &amp; Enquiry</a></li>
           </ul>
         </div>
